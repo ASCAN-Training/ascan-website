@@ -27,7 +27,7 @@
                     <div class="editor-content">
 
 
-                        <p>© 2022 ASCAN Training. All rights reserved.</p>
+                        <p>© <?php echo date('Y'); ?> ASCAN Training. All rights reserved.</p>
 
 
                         <h3>Statement/Declaration of Rights</h3>
